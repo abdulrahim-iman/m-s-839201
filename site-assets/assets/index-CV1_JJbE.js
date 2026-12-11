@@ -85,7 +85,7 @@ Message: {message}`,ar:`تأكيد حضور زفاف عبد الرحيم و إي
               m.jsxs("form", {
                 id: "rsvp-webform",
                 className: "rsvpf__form",
-                action: "https://script.google.com/macros/s/AKfycbzV73HjlRA2jPBf0XOa0SHlx48gMrJ9OLcrJo9l9TvcDiH7uB2GDvZmIs5ANw-OUTOt/exec",
+                action: "https://script.google.com/macros/s/AKfycbyd-jQK2Yv3xnVXUYQKlrup5XFonCPXq64DrKBhHhE5gmStYur3Rvl9HWQM21JxkMNX/exec",
                 method: "POST",
                 target: "rsvp-response-frame",
                 children: [
