@@ -4,3 +4,4 @@ html[data-lang=ar] .invite__name,html[data-lang=ar] .footer__names{font-family:v
 .rsvp-notice{position:fixed;z-index:10001;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;justify-content:space-between;gap:16px;width:calc(100vw - 32px);max-width:460px;box-sizing:border-box;padding:14px 18px;border:1px solid var(--gold);border-radius:14px;background:var(--cream);color:var(--ink);box-shadow:0 12px 32px rgba(0,0,0,.18);font-family:var(--font-ar-body);font-size:1rem;line-height:1.7;text-align:start}
 .rsvp-notice--error{border-color:#b55}
 .rsvp-notice__close{flex:0 0 auto;padding:0 2px;border:0;background:transparent;color:inherit;font:inherit;font-size:1.4rem;line-height:1;cursor:pointer}
+.rsvpf__fieldset{gap:180px}
