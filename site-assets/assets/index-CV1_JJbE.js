@@ -56,7 +56,8 @@ Message: {message}`,ar:`تأكيد حضور زفاف عبد الرحيم و إي
   M.useEffect(() => {
     const frame = document.getElementById("rsvp-response-frame");
     const handleMessage = (event) => {
-      if (!frame || event.source !== frame.contentWindow || !event.data || event.data.type !== "rsvp-result") return;
+      const isAppsScriptOrigin = event.origin === "https://script.google.com" || /^https:\/\/(?:[a-z0-9-]+-)?script\.googleusercontent\.com$/.test(event.origin);
+      if (!frame || (event.source !== frame.contentWindow && !isAppsScriptOrigin) || !event.data || event.data.type !== "rsvp-result") return;
       const isArabic = document.documentElement.getAttribute("data-lang") === "ar";
       if (event.data.result === "success") {
         setNotice({ result: "success", isArabic });
@@ -84,7 +85,7 @@ Message: {message}`,ar:`تأكيد حضور زفاف عبد الرحيم و إي
               m.jsxs("form", {
                 id: "rsvp-webform",
                 className: "rsvpf__form",
-                action: "https://script.google.com/macros/s/AKfycbyoqtX6g_rwrbcTi8zldjkZCmbZyD15GONFlxtL4WkOkKEhvKY5WNn09pOCCcLemlTO/exec",
+                action: "https://script.google.com/macros/s/AKfycbzV73HjlRA2jPBf0XOa0SHlx48gMrJ9OLcrJo9l9TvcDiH7uB2GDvZmIs5ANw-OUTOt/exec",
                 method: "POST",
                 target: "rsvp-response-frame",
                 children: [
